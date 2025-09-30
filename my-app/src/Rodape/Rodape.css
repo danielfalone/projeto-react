@@ -1,0 +1,20 @@
+.rodape {
+  background-color: #333; 
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px; 
+}
+
+.rodape p {
+  margin: 5px 0;
+}
+
+.rodape a {
+  color: #a7a7a7;
+  text-decoration: none;
+}
+
+.rodape a:hover {
+  color: white;
+}

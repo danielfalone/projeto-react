@@ -1,0 +1,32 @@
+.noticias-grid {
+  display: flex;
+  flex-direction: column; 
+  gap: 20px;
+}
+
+.noticia-item {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.noticia-item h3 {
+  margin-top: 0;
+}
+
+.noticia-item .data {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.noticia-item a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.noticia-item a:hover {
+  text-decoration: underline;
+}
